@@ -1,0 +1,38 @@
+.list-item{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    gap: 20px;
+}
+.container{
+    height: 80px;
+display: flex;
+background-color: black;
+color: white;
+align-items: center;
+justify-content: space-between;
+padding-left: 30px;
+padding-right: 30px;
+}
+.logo{
+    font-size: 24px;
+    cursor: pointer;
+}
+.list-item li{
+    cursor: pointer;
+    transition: 0.7s;
+}
+.list-item li:hover{
+    color: rgb(255, 27, 107);
+    transition: 0.7s;
+    font-size: large;
+}
+.pic{
+    cursor: pointer;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+
